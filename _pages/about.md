@@ -28,7 +28,7 @@ redirect_from:
     <article class="research-direction-card research-direction-card--adaptation">
       <span class="homepage-card-kicker">03 · ADAPTATION</span>
       <h3>Adaptive Robot Learning</h3>
-      <p>Using imitation learning, reinforcement learning, and online adaptation to improve manipulation policies and deploy them on physical robots.</p>
+      <p>Using reinforcement learning (online RL and Sim2Real transfer) to adapt engineered behaviors or behaviors learned through imitation into more effective manipulation policies, with a focus on online adaptation and reliable deployment on physical robots.</p>
     </article>
   </div>
 </section>
@@ -62,14 +62,13 @@ redirect_from:
     </article>
 
     <article class="homepage-project-card homepage-project-card--adaptation">
-      <a class="homepage-project-image" href="{{ '/projects/projects-1/' | relative_url }}" aria-label="Open the residual reinforcement learning project page">
-        <img src="{{ '/images/optimal_vic.svg' | relative_url }}" alt="Residual reinforcement learning framework for compliant manipulation" width="3517" height="2551" loading="lazy" decoding="async">
+      <a class="homepage-project-image" href="{{ '/research/' | relative_url }}#tri-online-rl" aria-label="Read about online reinforcement learning at Toyota Research Institute">
+        <img src="{{ '/images/tri-car-part-assembly.gif' | relative_url }}" alt="Live wrist-camera views and online success prediction during car-part assembly at Toyota Research Institute" width="400" height="376" loading="lazy" decoding="async">
       </a>
       <div class="homepage-project-body">
         <span class="homepage-card-kicker">03 · ADAPTATION</span>
-        <h3>Residual Reinforcement Learning for Compliant Manipulation</h3>
-        <p>Combining demonstrated manipulation skills with reinforcement-learning residuals for contact-rich robotic assembly.</p>
-        <p class="homepage-project-links"><a href="{{ '/projects/projects-1/' | relative_url }}">Project</a></p>
+        <h3>Online Reinforcement Learning for Reliable Car Part Assembly</h3>
+        <p>Developed a human-in-the-loop online RL pipeline on a customized mobile dual-arm platform, using multimodal sensor feedback to learn efficient and robust car-part insertion behaviors.</p>
       </div>
     </article>
   </div>
@@ -80,14 +79,14 @@ redirect_from:
   <p class="homepage-section-intro">A complete list is available on the <a href="{{ '/publications/' | relative_url }}">Publications page</a>.</p>
   <ol class="homepage-publication-list">
     <li>
-      <strong>Learn2Decompose: Learning Problem Decomposition for Efficient Sequential Multi-object Manipulation Planning.</strong><br>
-      <strong>Yan Zhang</strong>, Teng Xue, Amirreza Razmjoo, Sylvain Calinon. IEEE RA-L, 2025. <strong>ICRA 2026 Oral.</strong>
-      <span class="homepage-publication-links"><a href="https://arxiv.org/pdf/2408.06843v4">Paper</a> · <a href="https://sites.google.com/view/learn2decompose?usp=sharing">Project</a></span>
-    </li>
-    <li>
       <strong>Physics-Informed Eikonal Caging for Whole-Arm Manipulation Planning.</strong><br>
       <strong>Yan Zhang</strong>, Yiming Li, Yifei Dong, Florian T. Pokorny, Sylvain Calinon. arXiv preprint, 2026.
       <span class="homepage-publication-links"><a href="https://arxiv.org/pdf/2606.22143">Paper</a> · <a href="https://sites.google.com/view/piec4wam?usp=sharing">Project</a> · <a href="https://youtu.be/UwrkJNOqcno?si=TH8WY619j1b3o_g0">Video</a></span>
+    </li>
+    <li>
+      <strong>Learn2Decompose: Learning Problem Decomposition for Efficient Sequential Multi-object Manipulation Planning.</strong><br>
+      <strong>Yan Zhang</strong>, Teng Xue, Amirreza Razmjoo, Sylvain Calinon. IEEE RA-L, 2025. <strong>ICRA 2026 Oral.</strong>
+      <span class="homepage-publication-links"><a href="https://arxiv.org/pdf/2408.06843v4">Paper</a> · <a href="https://sites.google.com/view/learn2decompose?usp=sharing">Project</a></span>
     </li>
     <li>
       <strong>Logic Learning from Demonstrations for Multi-step Manipulation Tasks in Dynamic Environments.</strong><br>

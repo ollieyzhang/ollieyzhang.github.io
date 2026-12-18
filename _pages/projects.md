@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Research"
+title: "Projects"
 permalink: /research/
 author_profile: true
 redirect_from:
@@ -110,6 +110,31 @@ redirect_from:
   <p class="research-page-section-intro">I use imitation learning, reinforcement learning, and Sim2Real techniques to adapt manipulation and locomotion policies for deployment on physical robots.</p>
 
   <div class="research-project-list">
+    <article class="research-project-card research-project-card--featured" id="tri-online-rl">
+      <a class="research-project-image" href="{{ '/images/tri-car-part-assembly.gif' | relative_url }}" aria-label="View the Toyota Research Institute car-part assembly experiment">
+        <img src="{{ '/images/tri-car-part-assembly.gif' | relative_url }}" alt="Live wrist-camera views and online success prediction during car-part assembly at Toyota Research Institute" width="400" height="376" loading="lazy" decoding="async">
+      </a>
+      <div class="research-project-body">
+        <h3>Online Reinforcement Learning for Reliable Car Part Assembly</h3>
+        <p>This project develops an online reinforcement learning framework for millimeter-level car-part insertion on a mobile manipulator. Compliant control reduces contact forces and improves magnetic grasp stability. We evaluated multimodal sensing configurations for accurate and responsive success prediction and built an automated online RL pipeline for reliable training, achieving successful insertion behaviors across three distinct car-part surfaces with approximately one hour of on-robot learning.</p>
+        <p class="research-project-contribution"><strong>Role: Robotics Research Intern at TRI</strong> — led the development and deployment of the online RL pipeline.</p>
+      </div>
+    </article>
+
+    <article class="research-project-card">
+      <a class="research-project-image" href="https://sites.google.com/view/deepmimic?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Open the Quadruped Locomotion Sim2Real project website">
+        <img src="{{ '/images/tencent-locomotion.gif' | relative_url }}" alt="Simulated and real quadruped locomotion comparison at Tencent Robotics X" width="440" height="300" loading="lazy" decoding="async">
+      </a>
+      <div class="research-project-body">
+        <h3>Quadruped Locomotion Sim2Real — Tencent Robotics X</h3>
+        <p>This project investigated policy architectures and simulation factors affecting the robustness and generalization of animal-inspired locomotion policies. The learned behaviors were transferred from simulation to a custom-built quadruped robot.</p>
+        <p class="research-project-contribution"><strong>Role: Main contributor to Sim2Real transfer</strong> — investigated simulation and policy factors and conducted the real-robot transfer experiments.</p>
+        <p class="research-project-links">
+          <a href="https://sites.google.com/view/deepmimic?usp=sharing" target="_blank" rel="noopener noreferrer">Project</a>
+        </p>
+      </div>
+    </article>
+
     <article class="research-project-card">
       <a class="research-project-image" href="{{ '/projects/projects-1/' | relative_url }}" aria-label="Open the residual reinforcement learning project page">
         <img src="{{ '/images/optimal_vic.svg' | relative_url }}" alt="Residual reinforcement learning framework for compliant manipulation" loading="lazy" decoding="async">
@@ -135,20 +160,6 @@ redirect_from:
         <p class="research-project-links">
           <a href="https://ieeexplore.ieee.org/abstract/document/9863389" target="_blank" rel="noopener noreferrer">Paper</a>
           <a href="{{ '/projects/projects-3/' | relative_url }}">Project</a>
-        </p>
-      </div>
-    </article>
-
-    <article class="research-project-card">
-      <a class="research-project-image" href="https://sites.google.com/view/deepmimic?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Open the Quadruped Locomotion Sim2Real project website">
-        <img src="{{ '/images/deep_mimic_framework.svg' | relative_url }}" alt="DeepMimic policy framework for quadruped locomotion Sim2Real transfer" loading="lazy" decoding="async">
-      </a>
-      <div class="research-project-body">
-        <h3>Quadruped Locomotion Sim2Real</h3>
-        <p>This project investigated policy architectures and simulation factors affecting the robustness and generalization of animal-inspired locomotion policies. The learned behaviors were transferred from simulation to a custom-built quadruped robot.</p>
-        <p class="research-project-contribution"><strong>Role: Main contributor to Sim2Real transfer</strong> — investigated simulation and policy factors and conducted the real-robot transfer experiments.</p>
-        <p class="research-project-links">
-          <a href="https://sites.google.com/view/deepmimic?usp=sharing" target="_blank" rel="noopener noreferrer">Project</a>
         </p>
       </div>
     </article>
